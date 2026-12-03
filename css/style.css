@@ -442,12 +442,19 @@ footer{
     grid-template-columns:1fr;
     padding:20px;
   }
+  .col-lipsync{
+    margin-top:30px;
+    display:block;
+  }
 
   .jump-to{
     grid-template-columns:1fr;
     padding:20px;
   }
 
+  .resource-table{
+    justify-content:left;
+  }
   .blog-card{
     padding:0 20px 60px 20px;
   }
